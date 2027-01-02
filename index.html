@@ -11,6 +11,8 @@
     h1 { font-size:36px; margin:14px 0 12px; color:#fff; }
     p { color:#9ca3af; font-size:16px; }
     .card { background:#131823; border:1px solid #263042; border-radius:14px; padding:24px; margin-top:24px; }
+    .cta { display:inline-block; margin-top:14px; padding:14px 24px; border-radius:12px; background:#fe2c55; color:#fff; font-weight:800; font-size:16px; text-decoration:none; }
+    .cta:hover { opacity:0.92; }
     a { color:#38bdf8; text-decoration:none; }
     a:hover { text-decoration:underline; }
     .links { display:flex; gap:18px; flex-wrap:wrap; margin-top:24px; font-size:15px; font-weight:600; }
@@ -20,16 +22,19 @@
   <div class="wrap">
     <span class="badge">WestRift Media</span>
     <h1>WestRift Creator Studio</h1>
-    <p>WestRift Creator Studio is an internal video publishing workflow for the WestRift League of Legends esports and gaming channel. It helps creators review rendered vertical videos, configure captions, privacy controls, and interaction preferences, and publish content directly to connected social media accounts including TikTok, Instagram, and YouTube.</p>
+    <p>WestRift Creator Studio is a web-based video publishing studio for the WestRift League of Legends channel. Authenticate with TikTok Login Kit, preview rendered 9:16 vertical videos, configure captions, privacy controls, and interaction preferences, and publish directly via the TikTok Content Posting API.</p>
+    <a class="cta" href="./studio.html">Open Creator Studio &rarr;</a>
     <div class="card">
       <h2 style="margin-top:0;font-size:20px;color:#fff;">Supported Workflows</h2>
       <ul>
+        <li>TikTok OAuth 2.0 authentication via Login Kit (<code>user.info.basic</code>)</li>
         <li>Previewing 9:16 vertical gaming commentary videos before publishing</li>
         <li>Manual selection of TikTok privacy level, comments, duet, stitch, and commercial content disclosures</li>
-        <li>Direct OAuth 2.0 authentication via TikTok Login Kit and Content Posting API</li>
+        <li>Direct Post (<code>video.publish</code>) and Inbox Draft upload (<code>video.upload</code>)</li>
       </ul>
     </div>
     <div class="links">
+      <a href="./studio.html">Creator Studio</a>
       <a href="./terms.html">Terms of Service</a>
       <a href="./privacy.html">Privacy Policy</a>
       <a href="https://www.youtube.com/@west-rift" target="_blank" rel="noopener">YouTube (@west-rift)</a>
